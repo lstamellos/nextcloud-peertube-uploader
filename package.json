@@ -1,0 +1,10 @@
+{
+  "name": "peertubeuploader",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/files-action.js --bundle --minify --format=iife --outfile=js/files-action.js",
+    "watch": "npm run build -- --watch"
+  },
+  "dependencies": {"@nextcloud/files": "^4.2.0"},
+  "devDependencies": {"esbuild": "^0.25.0"}
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+    <id>peertubeuploader</id>
+    <name>PeerTube Uploader</name>
+    <summary>Upload αρχείων video του Nextcloud σε PeerTube</summary>
+    <description><![CDATA[Από το context menu οποιουδήποτε αρχείου video επιλέγεις «Upload to PeerTube», συμπληρώνεις τίτλο, περιγραφή, κανάλι, γλώσσα, κατηγορία, άδεια, tags και privacy, και το upload γίνεται σε background job με resumable chunked upload. Κάθε χρήστης συνδέει τους δικούς του λογαριασμούς σε οποιοδήποτε PeerTube instance (password, 2FA ή token για SSO). Προαιρετικά, ο διαχειριστής μπορεί να ενεργοποιήσει αυτόματο upload όλων των νέων video.]]></description>
+    <version>0.1.0</version>
+    <licence>agpl</licence>
+    <author>OmniaTV</author>
+    <namespace>PeerTubeUploader</namespace>
+    <category>multimedia</category>
+    <bugs>https://github.com/lstamellos/nextcloud-peertube-uploader/issues</bugs>
+    <dependencies>
+        <php min-version="8.2"/>
+        <nextcloud min-version="32" max-version="35"/>
+    </dependencies>
+    <settings>
+        <admin>OCA\PeerTubeUploader\Settings\Admin</admin>
+        <admin-section>OCA\PeerTubeUploader\Settings\AdminSection</admin-section>
+        <personal>OCA\PeerTubeUploader\Settings\Personal</personal>
+        <personal-section>OCA\PeerTubeUploader\Settings\PersonalSection</personal-section>
+    </settings>
+</info>

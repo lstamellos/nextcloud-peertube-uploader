@@ -1,0 +1,11 @@
+.ptu-overlay { position: fixed; inset: 0; z-index: 10000; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, .5); }
+.ptu-dialog { width: min(640px, 94vw); max-height: 90vh; overflow: auto; padding: 20px 24px; border-radius: var(--border-radius-large, 12px); background: var(--color-main-background); color: var(--color-main-text); box-shadow: 0 0 30px rgba(0, 0, 0, .4); }
+.ptu-dialog h2 { margin-top: 0; }
+.ptu-field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
+.ptu-field input[type=text], .ptu-field select, .ptu-field textarea, .ptu-field input[type=datetime-local] { width: 100%; }
+.ptu-label { font-weight: bold; }
+.ptu-check { display: block; margin: 8px 0; }
+.ptu-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+.ptu-status.ok { color: var(--color-success-text, var(--color-main-text)); }
+.ptu-status.err { color: var(--color-error-text, var(--color-error)); }
+.ptu-dialog details { margin: 8px 0; }

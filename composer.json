@@ -1,0 +1,10 @@
+{
+  "name": "omniatv/peertubeuploader",
+  "description": "Nextcloud app: auto-upload videos to PeerTube",
+  "license": "AGPL-3.0-or-later",
+  "require": {"php": ">=8.2"},
+  "require-dev": {"phpunit/phpunit": "^10.5", "nextcloud/ocp": "dev-stable32"},
+  "autoload": {"psr-4": {"OCA\\PeerTubeUploader\\": "lib/"}},
+  "config": {"sort-packages": true},
+  "scripts": {"test": "phpunit -c phpunit.xml"}
+}
